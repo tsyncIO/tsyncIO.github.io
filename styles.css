@@ -23,8 +23,8 @@ html {
 
 body {
   margin: 0;
-  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.94rem;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 1rem;
   color: var(--ink);
   background-color: var(--paper);
   /* Excalidraw-inspired pen-and-paper graph grid */
@@ -34,7 +34,7 @@ body {
     linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-major) 1px, transparent 1px);
   background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
-  line-height: 1.65;
+  line-height: 1.62;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -159,12 +159,12 @@ code {
 }
 
 .hero h1 {
-  font-family: 'Space Mono', 'JetBrains Mono', monospace;
-  font-size: clamp(2rem, 4.5vw, 2.95rem);
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: clamp(2.15rem, 4.8vw, 3.1rem);
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.12;
   margin: 0 0 1.1rem;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
 }
 
 .hero-lead {
@@ -293,11 +293,11 @@ mark.hl {
 }
 
 .section-head h2 {
-  font-family: 'Space Mono', 'JetBrains Mono', monospace;
-  font-size: 1.65rem;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 1.75rem;
   font-weight: 700;
   margin: 0 0 0.3rem;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
 }
 
 .section-head p {
@@ -509,8 +509,8 @@ mark.hl {
 }
 
 .contact-card h2 {
-  font-family: 'Space Mono', 'JetBrains Mono', monospace;
-  font-size: 1.55rem;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 1.65rem;
   font-weight: 700;
   margin: 0 0 0.35rem;
 }
