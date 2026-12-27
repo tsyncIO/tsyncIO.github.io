@@ -124,21 +124,30 @@ buttons.forEach((btn) => {
 
 renderProjects("all");
 
-// Typewriter effect for hero name
+// Typewriter effect for hero name (loops with short pause)
 const typedEl = document.getElementById("typed-name");
 if (typedEl) {
   const fullName = typedEl.textContent.trim();
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!prefersReduced) {
-    typedEl.textContent = "";
     let i = 0;
+    const startTyping = () => {
+      i = 0;
+      typedEl.textContent = "";
+      typeNext();
+    };
     const typeNext = () => {
       if (i <= fullName.length) {
         typedEl.textContent = fullName.slice(0, i);
         i += 1;
-        setTimeout(typeNext, 85);
+        setTimeout(typeNext, 90);
+      } else {
+        setTimeout(() => {
+          typedEl.textContent = "";
+          setTimeout(startTyping, 450);
+        }, 2200);
       }
     };
-    setTimeout(typeNext, 250);
+    setTimeout(startTyping, 250);
   }
 }
