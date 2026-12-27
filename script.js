@@ -123,3 +123,22 @@ buttons.forEach((btn) => {
 });
 
 renderProjects("all");
+
+// Typewriter effect for hero name
+const typedEl = document.getElementById("typed-name");
+if (typedEl) {
+  const fullName = typedEl.textContent.trim();
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!prefersReduced) {
+    typedEl.textContent = "";
+    let i = 0;
+    const typeNext = () => {
+      if (i <= fullName.length) {
+        typedEl.textContent = fullName.slice(0, i);
+        i += 1;
+        setTimeout(typeNext, 85);
+      }
+    };
+    setTimeout(typeNext, 250);
+  }
+}

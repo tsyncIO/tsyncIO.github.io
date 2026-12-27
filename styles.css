@@ -165,6 +165,22 @@ code {
   line-height: 1.12;
   margin: 0 0 1.1rem;
   letter-spacing: -0.02em;
+  min-height: 1.15em;
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 0.56em;
+  height: 0.92em;
+  margin-left: 0.12em;
+  background: var(--ink);
+  vertical-align: -0.08em;
+  animation: blink-cursor 0.9s steps(1, end) infinite;
+}
+
+@keyframes blink-cursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
 }
 
 .hero-lead {
