@@ -7,23 +7,20 @@
   <meta name="description" content="AI-native software developer and AI Engineer building Vision-Language Models (VLM), Vision-Language-Action (VLA) workflows, and Vision Agentic Systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot"></span>
+        <span class="brand-mark" aria-hidden="true">ts</span>
         <span>tsyncIO</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#about">About</a>
+        <a href="#about">Focus</a>
         <a href="#projects">Projects</a>
         <a href="#stack">Stack</a>
-        <a href="#activity">Activity</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -33,64 +30,72 @@
     <!-- Hero -->
     <section class="hero" aria-label="Introduction">
       <div class="hero-content">
-        <p class="eyebrow">AI-Native Software Dev &middot; AI Engineer</p>
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>AI-Native Software Dev &middot; AI Engineer</span>
+        </div>
         <h1>Tanvir Kabir Shaon</h1>
         <p class="hero-lead">
-          Building <strong>VLM</strong>, <strong>VLA</strong>, and
-          <strong>Vision Agentic Systems</strong> — local-first multimodal reasoning runtimes,
-          autonomous visual discovery agents, and reproducible video/vision pipelines
-          that turn perception models into reliable software.
+          Designing <mark class="hl">VLM</mark>, <mark class="hl">VLA</mark>, and
+          <mark class="hl">Vision Agentic Systems</mark> — local-first multimodal reasoning
+          runtimes, autonomous visual discovery agents, and reproducible video/vision pipelines
+          that turn perception models into dependable software.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Featured Projects</a>
-          <a href="https://github.com/tsyncIO" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub &nearr;</a>
-          <a href="https://www.linkedin.com/in/tanvir-kabir-shaon/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn &nearr;</a>
+          <a href="#projects" class="btn btn-primary">Explore Projects &darr;</a>
+          <a href="https://github.com/tsyncIO" target="_blank" rel="noopener noreferrer" class="btn btn-sketch">GitHub &nearr;</a>
+          <a href="https://www.linkedin.com/in/tanvir-kabir-shaon/" target="_blank" rel="noopener noreferrer" class="btn btn-sketch">LinkedIn &nearr;</a>
         </div>
         <div class="hero-meta">
-          <span><strong>Focus:</strong> VLM, VLA &amp; Vision Agentic Systems</span>
-          <span><strong>Base:</strong> Wuppertal, Germany &middot; M.Sc. CSiS</span>
+          <span><strong>Base:</strong> Wuppertal, Germany</span>
+          <span><strong>Program:</strong> M.Sc. CSiS, University of Wuppertal</span>
         </div>
       </div>
-      <div class="hero-avatar-wrap">
+
+      <figure class="hero-avatar-card">
         <img
           src="https://avatars.githubusercontent.com/u/99564972?v=4"
           alt="Tanvir Kabir Shaon avatar"
           class="hero-avatar"
-          width="180"
-          height="180"
+          width="176"
+          height="176"
         />
-        <div class="avatar-caption">
-          <code>@tsyncIO</code>
-          <span>140+ public repos</span>
-        </div>
-      </div>
+        <figcaption class="avatar-caption">
+          <span class="mono">@tsyncIO</span>
+          <a href="https://github.com/tsyncIO?tab=repositories" target="_blank" rel="noopener noreferrer">repositories &nearr;</a>
+        </figcaption>
+      </figure>
     </section>
 
-    <!-- About / Focus -->
+    <!-- Focus -->
     <section id="about" class="section">
       <div class="section-head">
+        <span class="section-kicker">01 / Focus</span>
         <h2>What I Build</h2>
-        <p>Designing AI-native software where visual perception, language reasoning, and deterministic tool execution work as one loop.</p>
+        <p>Software architectures where visual perception, language reasoning, and deterministic tool execution run as one loop.</p>
       </div>
       <div class="focus-grid">
-        <article class="focus-card">
+        <article class="paper-card">
+          <span class="card-index">A</span>
           <h3>Vision Agentic Systems</h3>
           <p>
-            Architecting local-first multi-turn agents that perceive visual inputs, plan actions,
+            Local-first multi-turn agents that perceive visual inputs, plan actions,
             critique outputs, and iterate using LangGraph, vLLM, Qwen2.5-VL, and Mini-o3.
           </p>
         </article>
-        <article class="focus-card">
+        <article class="paper-card">
+          <span class="card-index">B</span>
           <h3>VLM &amp; VLA Foundations</h3>
           <p>
             Bridging vision-language models, face/object perception, and closed-loop action
-            policies into testable software architectures with clear validation boundaries.
+            policies into testable software with explicit validation boundaries.
           </p>
         </article>
-        <article class="focus-card">
+        <article class="paper-card">
+          <span class="card-index">C</span>
           <h3>AI-Native Pipelines &amp; Compute</h3>
           <p>
-            Shipping reproducible, headless ComfyUI video workflows with <code>uv</code> and
+            Self-contained headless ComfyUI video workflows managed with <code>uv</code> and
             automated multi-GPU training orchestration via GitHub Actions and Kaggle/Colab.
           </p>
         </article>
@@ -101,8 +106,9 @@
     <section id="projects" class="section">
       <div class="section-head row-between">
         <div>
+          <span class="section-kicker">02 / Selected Work</span>
           <h2>Featured Projects</h2>
-          <p>Selected work aligned with VLM, VLA, and Vision Agentic Systems from <a href="https://github.com/tsyncIO?tab=repositories" target="_blank" rel="noopener noreferrer">github.com/tsyncIO</a>.</p>
+          <p>Curated repositories from <a href="https://github.com/tsyncIO?tab=repositories" target="_blank" rel="noopener noreferrer">github.com/tsyncIO</a>.</p>
         </div>
         <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
           <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
@@ -115,14 +121,15 @@
       <div id="projects-grid" class="projects-grid"></div>
     </section>
 
-    <!-- Tech Stack -->
+    <!-- Stack -->
     <section id="stack" class="section">
       <div class="section-head">
+        <span class="section-kicker">03 / Toolbox</span>
         <h2>Stack &amp; Tools</h2>
-        <p>Technologies used directly across the repositories above.</p>
+        <p>No proficiency bars — just the tools I build and ship with.</p>
       </div>
       <div class="stack-grid">
-        <div class="stack-group">
+        <div class="paper-card stack-group">
           <h3>VLM, Agents &amp; Perception</h3>
           <div class="tag-list">
             <span class="tag">PyTorch</span>
@@ -138,7 +145,7 @@
             <span class="tag">OpenCV</span>
           </div>
         </div>
-        <div class="stack-group">
+        <div class="paper-card stack-group">
           <h3>AI-Native Software &amp; APIs</h3>
           <div class="tag-list">
             <span class="tag">Python</span>
@@ -154,7 +161,7 @@
             <span class="tag">RLHF</span>
           </div>
         </div>
-        <div class="stack-group">
+        <div class="paper-card stack-group">
           <h3>Compute &amp; MLOps</h3>
           <div class="tag-list">
             <span class="tag">Docker</span>
@@ -169,39 +176,18 @@
       </div>
     </section>
 
-    <!-- Contributions / Activity -->
-    <section id="activity" class="section">
-      <div class="section-head">
-        <h2>Contributions &amp; Activity</h2>
-        <p>Live contribution overview from GitHub.</p>
-      </div>
-      <div class="activity-card">
-        <a href="https://github.com/tsyncIO" target="_blank" rel="noopener noreferrer" class="chart-link">
-          <img
-            src="https://ghchart.rshah.org/38bdf8/tsyncIO"
-            alt="tsyncIO GitHub contribution chart"
-            loading="lazy"
-            class="contrib-chart"
-          />
-        </a>
-        <div class="activity-footer">
-          <span>Source: <code>github.com/tsyncIO</code></span>
-          <a href="https://github.com/tsyncIO?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all repositories &rarr;</a>
-        </div>
-      </div>
-    </section>
-
     <!-- Contact -->
     <section id="contact" class="section contact-section">
       <div class="contact-card">
         <div>
-          <h2>Get in Touch</h2>
-          <p>Open to collaborating on VLM, VLA, and Vision Agentic Systems engineering roles and research prototypes.</p>
+          <span class="section-kicker">04 / Contact</span>
+          <h2>Let&rsquo;s Build Together</h2>
+          <p>Open to VLM, VLA, and Vision Agentic Systems engineering roles and research collaborations.</p>
         </div>
         <div class="contact-links">
           <a href="mailto:mtanvir360@gmail.com" class="btn btn-primary">mtanvir360@gmail.com</a>
-          <a href="https://www.linkedin.com/in/tanvir-kabir-shaon/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
-          <a href="https://github.com/tsyncIO" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+          <a href="https://www.linkedin.com/in/tanvir-kabir-shaon/" target="_blank" rel="noopener noreferrer" class="btn btn-sketch">LinkedIn &nearr;</a>
+          <a href="https://github.com/tsyncIO" target="_blank" rel="noopener noreferrer" class="btn btn-sketch">GitHub &nearr;</a>
         </div>
       </div>
     </section>
@@ -210,7 +196,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 Tanvir Kabir Shaon (<code>tsyncIO</code>)</span>
-      <span>Built for GitHub Pages</span>
+      <a href="https://github.com/tsyncIO/tsyncIO.github.io" target="_blank" rel="noopener noreferrer">Source on GitHub &nearr;</a>
     </div>
   </footer>
 
