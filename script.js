@@ -9,6 +9,14 @@ const PROJECTS = [
     tags: ["Vision Agent", "VLM", "LangGraph", "vLLM", "Qwen2.5-VL"]
   },
   {
+    name: "benchlens-mcp",
+    url: "https://github.com/tsyncIO/benchlens-mcp",
+    lang: "Python",
+    category: "agents",
+    desc: "Local-first FastMCP server, regression detection engine, log triage FastAPI backend, SQLite HITL feedback store, and review dashboard built spec-first with uv.",
+    tags: ["MCP", "FastMCP", "FastAPI", "Pydantic", "HITL", "Docker"]
+  },
+  {
     name: "omnisearch-agent",
     url: "https://github.com/tsyncIO/omnisearch-agent",
     lang: "Python",
