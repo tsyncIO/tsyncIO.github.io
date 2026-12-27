@@ -4,6 +4,7 @@ const PROJECTS = [
     url: "https://github.com/tsyncIO/VisionOps",
     lang: "Python",
     category: "agents",
+    gif: "https://raw.githubusercontent.com/tsyncIO/VisionOps/main/assets/demo.gif",
     desc: "Local-first vision agentic platform that analyzes visual inputs, constructs structured representations, generates outputs, critiques them visually, and iteratively refines them (Next.js → FastAPI → LangGraph → vLLM / Qwen2.5-VL).",
     tags: ["Vision Agent", "VLM", "LangGraph", "vLLM", "Qwen2.5-VL"]
   },
@@ -12,6 +13,7 @@ const PROJECTS = [
     url: "https://github.com/tsyncIO/omnisearch-agent",
     lang: "Python",
     category: "agents",
+    gif: "https://raw.githubusercontent.com/tsyncIO/omnisearch-agent/main/assets/demo.gif",
     desc: "Autonomous multi-turn visual discovery and live web intelligence agent powered by Mini-o3 & Qwen2.5-VL, engineered for 16GB VRAM (RTX A4000) with an interactive Gradio runtime.",
     tags: ["Multi-Turn Agent", "VLM", "Mini-o3", "Qwen2.5-VL", "Gradio"]
   },
@@ -52,6 +54,7 @@ const PROJECTS = [
     url: "https://github.com/tsyncIO/kontextloop",
     lang: "Python",
     category: "agents",
+    gif: "https://raw.githubusercontent.com/tsyncIO/kontextloop/main/assets/demo.gif",
     desc: "Offline AI-native terminal runtime (kloop) pairing local LLMs via Ollama with a Rich TUI for context-driven synthesis and interactive German dialogue learning.",
     tags: ["Local LLM", "Ollama", "AI-Native CLI", "Rich"]
   },
@@ -86,6 +89,10 @@ function renderProjects(filter) {
       (p) => `
       <article class="project-card">
         <div>
+          ${p.gif ? `
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="project-media">
+            <img src="${p.gif}" alt="${p.name} demo" loading="lazy" onerror="this.parentElement.style.display='none'" />
+          </a>` : ""}
           <div class="project-top">
             <h3 class="project-title">
               <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name}</a>

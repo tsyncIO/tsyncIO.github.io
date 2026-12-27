@@ -410,6 +410,24 @@ mark.hl {
   box-shadow: 5px 5px 0 var(--ink);
 }
 
+.project-media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 1rem;
+  border-radius: 7px;
+  border: 1.5px solid var(--ink);
+  background: #f4f4f5;
+  overflow: hidden;
+}
+
+.project-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .project-top {
   display: flex;
   align-items: baseline;
