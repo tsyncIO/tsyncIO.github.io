@@ -11,10 +11,10 @@ const PROJECTS = [
   {
     name: "benchlens-mcp",
     url: "https://github.com/tsyncIO/benchlens-mcp",
-    lang: "Python",
+    lang: "Python / TS",
     category: "agents",
-    desc: "Local-first FastMCP server, regression detection engine, log triage FastAPI backend, SQLite HITL feedback store, and review dashboard built spec-first with uv.",
-    tags: ["MCP", "FastMCP", "FastAPI", "Pydantic", "HITL", "Docker"]
+    desc: "Local-first MCP server (mcp 2.x), regression detection engine, log triage FastAPI backend, ChromaDB vector lookup, SQLite HITL store & TypeScript dashboard. Sample run: 3/3 regressions caught (recall 1.00, worst p99_frame_ms +52.0%, confidence 0.9).",
+    tags: ["MCP", "TypeScript", "ChromaDB", "FastAPI", "Pydantic", "Docker"]
   },
   {
     name: "omnisearch-agent",
